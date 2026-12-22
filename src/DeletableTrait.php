@@ -6,6 +6,9 @@ namespace Siganushka\Contracts\Doctrine;
 
 use Doctrine\ORM\Mapping as ORM;
 
+/**
+ * @see DeletableInterface for the usage notes and known limitations
+ */
 trait DeletableTrait
 {
     #[ORM\Column]
